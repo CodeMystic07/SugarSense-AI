@@ -1,21 +1,29 @@
-# DHCP - Diabetes Health Care Programme
+# SugarSense AI — Smart Diabetes Care Powered by Generative Intelligence
 
+SugarSense AI is an advanced, integrated healthcare application designed to support diabetes management and overall health monitoring. Unlike conventional detection or prediction tools, SugarSense AI leverages Generative AI (Gemini) to deliver intelligent, real-time insights and personalized responses.
 
-https://github.com/user-attachments/assets/bbc1fe6c-6ac4-480c-a332-9d2aefdf23d3
+At the heart of the platform is Capsule, an interactive AI chatbot that provides instant, accurate answers to your queries — whether they’re about symptoms, medication dosage, diet, health implications, or side effects. Capsule ensures you have 24/7 access to reliable diabetes care support.
 
-DHCP or Diabetes Health Care Programme is an integrated healthcare application focused on Diabetes and its health implications. Unlike normal detection or prediction software, DHCP uses Generative AI (Gemini) which produces responses and data in real time. What more? You get a completely interactive and real-time chatbot named Capsule. You have any doubts regarding symptoms, medical dosage, health implications, side effects or anything that comes to your mind, Capsule will answer you tirelessly.
+## Tech Stack
 
-## Tech Used:
 - Python (3.12 or higher)
+
 - Streamlit
+
 - React JS
-- Cron JOB
+
+- Cron Jobs
+
 - Gemini AI API
 
-## Modules:
-- Home Page
-- Ask Query
+## Modules
+
+- Home Dashboard
+
+- Ask Query (Chat with Capsule)
+
 - Diagnosis
+
 - Result Visualization
-- Knowledge Center (Upcoming)
-- Suggestion Box (Upcoming)
+
+
